@@ -3,8 +3,7 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
 
-// Data wire is connected to GPIO 4
-#define ONE_WIRE_BUS 4
+#define ONE_WIRE_BUS 4 // GPIO pin
 
 const char* ssid = "";
 const char* password = "";
@@ -12,10 +11,8 @@ const char* password = "";
 int wiFiConnectTimeout = 10; //seconds
 int sensorReadDelay = 60*15; //seconds
 
-// Setup a oneWire instance to communicate with any OneWire devices
 OneWire oneWire(ONE_WIRE_BUS);
 
-// Pass our oneWire reference to Dallas Temperature sensor 
 DallasTemperature sensors(&oneWire);
 
 void setup(){
